@@ -27,10 +27,12 @@ const Sidebar = () => {
           Dashboard
         </NavLink>
 
-        <NavLink to="/missions">
-          <HandHeart />
-          Missions
-        </NavLink>
+        {user?.role !== "ADMIN" && (
+          <NavLink to="/missions">
+            <HandHeart />
+            Missions
+          </NavLink>
+        )}
 
         <NavLink to="/applications">
           <ListChecks />
