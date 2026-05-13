@@ -1,0 +1,11 @@
+import express from "express";
+import { applyToMission, getApplications, updateApplicationStatus } from "../controllers/applicationController";
+import { protect } from "../middlewares/authMiddleware";
+import { authorizeRoles } from "../middlewares/roleMiddleware";
+import { UserRole } from "../models/User";
+const router = express.Router();
+router.use(protect);
+router.get("/", getApplications);
+router.post("/missions/:missionId", authorizeRoles(UserRole.VOLUNTEER), applyToMission);
+router.patch("/:id/status", authorizeRoles(UserRole.REQUESTER, UserRole.ADMIN), updateApplicationStatus);
+export default router;

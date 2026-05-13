@@ -1,0 +1,11 @@
+import express from "express";
+import { getAllMissions, getUsers, updateUserStatus } from "../controllers/adminController";
+import { protect } from "../middlewares/authMiddleware";
+import { authorizeRoles } from "../middlewares/roleMiddleware";
+import { UserRole } from "../models/User";
+const router = express.Router();
+router.use(protect, authorizeRoles(UserRole.ADMIN));
+router.get("/users", getUsers);
+router.patch("/users/:id/status", updateUserStatus);
+router.get("/missions", getAllMissions);
+export default router;

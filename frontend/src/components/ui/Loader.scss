@@ -1,0 +1,1 @@
+@use "../../styles/variables" as *;.loader{padding:40px;display:flex;align-items:center;justify-content:center;gap:12px;color:$muted}.loader div{width:24px;height:24px;border:3px solid $border;border-top-color:$primary;border-radius:50%;animation:spin .8s linear infinite}@keyframes spin{to{transform:rotate(360deg)}}

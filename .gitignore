@@ -1,0 +1,170 @@
+# =========================
+# Dependencies
+# =========================
+node_modules/
+**/node_modules/
+
+# =========================
+# Node / TypeScript builds
+# =========================
+dist/
+build/
+coverage/
+*.tsbuildinfo
+
+# =========================
+# Vite / React
+# =========================
+.vite/
+frontend/dist/
+frontend/build/
+
+# =========================
+# Environment files
+# =========================
+.env
+.env.*
+!.env.example
+
+# =========================
+# Logs
+# =========================
+logs/
+*.log
+npm-debug.log*
+yarn-debug.log*
+yarn-error.log*
+pnpm-debug.log*
+
+# =========================
+# Python virtual environments
+# =========================
+.venv/
+venv/
+env/
+ENV/
+__pycache__/
+*.py[cod]
+*$py.class
+
+# =========================
+# Python / AI outputs
+# =========================
+.ipynb_checkpoints/
+*.pth
+*.pt
+*.h5
+*.onnx
+*.pkl
+*.joblib
+
+# Optional: ignore downloaded datasets
+# Remove these lines if you want to commit small sample datasets.
+data/
+ai/data/
+**/data/
+
+# Keep dataset documentation if needed
+!**/data/README*.md
+!**/ai/data/README*.md
+
+# =========================
+# Streamlit
+# =========================
+.streamlit/secrets.toml
+
+# =========================
+# Uploads / generated files
+# =========================
+uploads/
+**/uploads/
+tmp/
+temp/
+
+# =========================
+# MongoDB / Docker volumes
+# =========================
+mongo-data/
+mongodb-data/
+data/db/
+docker-data/
+*.dump
+
+# =========================
+# OS files
+# =========================
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# =========================
+# IDE / Editor
+# =========================
+.vscode/
+.idea/
+*.swp
+*.swo
+
+# Keep recommended VS Code settings if you want
+# !.vscode/settings.json
+# !.vscode/extensions.json
+
+# =========================
+# Package managers
+# =========================
+package-lock.json
+yarn.lock
+pnpm-lock.yaml
+
+# If you want reproducible installs, comment the three lines above
+# and commit package-lock.json.
+
+# =========================
+# Archives / exported deliverables
+# =========================
+*.zip
+*.rar
+*.7z
+*.tar
+*.tar.gz
+
+# =========================
+# LaTeX / Overleaf auxiliary files
+# =========================
+*.aux
+*.bbl
+*.bcf
+*.blg
+*.fdb_latexmk
+*.fls
+*.log
+*.out
+*.run.xml
+*.synctex.gz
+*.toc
+*.lof
+*.lot
+*.nav
+*.snm
+*.vrb
+*.xdv
+*.dvi
+*.ps
+
+# Keep final PDF optional
+# *.pdf
+
+# =========================
+# Local test databases
+# =========================
+*.sqlite
+*.sqlite3
+*.db
+
+# =========================
+# Misc
+# =========================
+.cache/
+.parcel-cache/
+.eslintcache
+**/database/

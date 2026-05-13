@@ -1,0 +1,13 @@
+import express from "express";
+import { createMission, deleteMission, getMission, getMissions, moderateMission, updateMission } from "../controllers/missionController";
+import { protect } from "../middlewares/authMiddleware";
+import { authorizeRoles } from "../middlewares/roleMiddleware";
+import { UserRole } from "../models/User";
+const router = express.Router();
+router.get("/", protect, getMissions);
+router.post("/", protect, authorizeRoles(UserRole.REQUESTER, UserRole.ADMIN), createMission);
+router.get("/:id", protect, getMission);
+router.put("/:id", protect, updateMission);
+router.delete("/:id", protect, deleteMission);
+router.patch("/:id/moderate", protect, authorizeRoles(UserRole.ADMIN), moderateMission);
+export default router;
